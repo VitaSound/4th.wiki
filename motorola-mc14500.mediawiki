@@ -1,0 +1,64 @@
+{{motorola title|MC14500}}
+{{ic family
+| title             = Motorola MC14500 Family
+| image             = MC14500BCP.jpg
+| caption           = 1-bit {{\|MC14500B|MC14500BCP}}
+| developer         = Motorola
+| manufacturer      = Motorola
+| type              = microprocessors
+| production start  = 1976
+| production end    = 1996
+| arch              = 1-bit, Harvard
+| isa               = MC14500
+| word              = 1 bit
+| proc              = <!-- process, e.g. "8 μm"                                      -->
+| tech              = CMOS
+| clock             = <!-- clock speed, e.g. "740 kHz"  IF RANGE, USE PARAM BELOW!   -->
+| clock min         = 10 kHz
+| clock max         = 1 MHz
+| package           = DIP16
+}}
+The '''MC14500''' was a [[microprocessor family|family]] of {{arch|1}} task-oriented [[microprocessor]] chipsets designed by [[Motorola]] in the late 1970s intended to replace older relay-based [[ladder logic]] as a cheap [[programmable logic controller]]. Production continued well into the 1990s.
+
+== Overview ==
+MC14500, '''Industrial Control Unit''' ('''ICU'''), was a very simple, small-scale integration (SSI), 1-bit microprocessor designed by Motorola. Intended to serve as a very simple programmable logic controller and replace and simplify older machinery, the MC14500 cheap price and ease of many uses allowed it to be sold and used in many additional areas. Maximum flexibility was offered by the chip as a result of having no provisions for instruction or data addressing, leaving it to the system designers.
+
+The MC14500 was also very easy to manufacture. During the early 1980s the chip ease of manufacturability was the reason it entered mass production in a number of large facilities in China (e.g., [[Shanghai Radio Factory 14]]) 
+
+== Members ==
+{| class="wikitable"
+|-
+! Part !! Description
+|-
+| {{\|MC14500B}} || Microprocessor
+|-
+| {{motorola|MCM7641}} || Program Counter
+|-
+| {{motorola|MC14099}} || 
+|-
+| {{motorola|MC14512}} || 
+|-
+| {{motorola|MC14599}} || 
+|-
+| {{motorola|MC14168}} || EPROM
+|}
+
+== Architecture ==
+The MC14500B is a true {{arch|1}} microprocessor - all operations are done on single-bit operands. The MC14500B comes with an internal clock that may be controlled via an external resistor. While designed to run at 1 MHz, it may be tuned down to 10 KHz or hooked up to an external clock altogether.
+
+The MC14500B does not include any on-chip memory nor a [[program counter]]. A program counter is not provided because this MPU has no notion of memory at all, and by extension no notion of addresses. It implements an early [[Harvard architecture]] type of flow where separate instruction lines and data lines are fed to it. Individual instructions and values are fed in each clock cycle and the result can be read via a number of output lines. Typically a [[PROM]] chip such as the {{motorola|MCM7641}} and PC such as the {{motorola|MC145168}} were used to form a complete system. Because this was done externally, in theory at least, this MPU can support any amount of memory needed.
+
+The MC14500B has a number of output lines to help facilitate [[subroutine]] returns, [[branching]], [[conditional]], and general purpose I/O. However since there are no built-in support for memory or addressing, they have to be dealt with externally, possibly with some glue chips.
+
+=== ISA ===
+{{main|motorola/mc14500/isa|l1=MC14500 ISA}}
+The MC14500B has a single register (the result register) and supports 16 different operations.
+
+== Documents ==
+* [[:File:Motorola MC14500B Industial Control Unit Handbook.pdf|Motorola MC14500B Industial Control Unit Handbook]]
+
+== See also ==
+* {{gi|SBA}}
+
+== References ==
+* Yubiao, He. Current situation of the development and manufacture of vary large scale integrated devices in China. No. FTD-ID (RS) T-0256-88. FOREIGN TECHNOLOGY DIV WRIGHT-PATTERSON AFB OH, 1988.
