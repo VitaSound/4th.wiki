@@ -67,4 +67,4 @@ https://hackaday.io/project/181025-reimplementing-a-1-bit-cpu
 
 https://blog.adafruit.com/2021/06/11/a-one-bit-processor-explained-the-vintage-mc14500b-vintagecomputing-kenshirriff/
 
-
+https://hackaday.com/tag/mc14500/
