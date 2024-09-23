@@ -68,3 +68,19 @@ https://hackaday.io/project/181025-reimplementing-a-1-bit-cpu
 https://blog.adafruit.com/2021/06/11/a-one-bit-processor-explained-the-vintage-mc14500b-vintagecomputing-kenshirriff/
 
 https://hackaday.com/tag/mc14500/
+
+https://dzen.ru/a/ZXgCtRBKNQC6xzVP
+
+https://translated.turbopages.org/proxy_u/en-ru.ru.06af8df1-66f15a74-698b4de1-74722d776562/https/www.minecraftforum.net/forums/archive/alpha/alpha-survival-single-player/816385-my-1-bit-beta-cpu
+
+https://www.youtube.com/watch?v=3nwmBgD09t8
+
+GAL http://www.nedopc.org/forum/viewtopic.php?t=9951
+
+https://github.com/dvarkin-ru/GAL14500
+
+https://hackaday.io/project/176846-gal14500
+
+https://www.rlocman.ru/review/article.html?di=147722
+
+
