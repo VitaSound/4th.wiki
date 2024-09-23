@@ -48,3 +48,23 @@ Yubiao, He. Current situation of the development and manufacture of vary large s
 # Links
 
 [Original Link on WikiChip.org](https://en.wikichip.org/wiki/motorola/mc14500)
+
+http://www.brouhaha.com/~eric/retrocomputing/motorola/mc14500b/
+
+https://unimplementedtrap.com/mc14500b-1-bit-computer
+
+https://github.com/nicolacimmino/PLC-14500
+
+https://www.heinpragt.nl/?p=2749
+
+https://www.heinpragt.nl/?p=2751
+
+https://en.wikipedia.org/wiki/Motorola_MC14500B
+
+https://forum.vcfed.org/index.php?threads/1-yes-one-bit-computer-mc14500b.5371/
+
+https://hackaday.io/project/181025-reimplementing-a-1-bit-cpu
+
+https://blog.adafruit.com/2021/06/11/a-one-bit-processor-explained-the-vintage-mc14500b-vintagecomputing-kenshirriff/
+
+
