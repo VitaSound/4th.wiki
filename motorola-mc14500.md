@@ -83,4 +83,4 @@ https://hackaday.io/project/176846-gal14500
 
 https://www.rlocman.ru/review/article.html?di=147722
 
-
+https://github.com/GeraldWodni/ladder-14500
